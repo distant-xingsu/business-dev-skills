@@ -6,7 +6,7 @@
 
 | 技能 | 调用标识 | 适用场景 |
 | --- | --- | --- |
-| [后台管理界面设计](skills/dev-pc-product-ui-design/SKILL.md) | `$dev-pc-product-ui-design` | 搜索表格、表单详情、弹窗抽屉、按钮图标、提示文案、布局与滚动 |
+| [后台管理界面设计](skills/dev-pc-product-ui-design/SKILL.md) | `$dev-pc-product-ui-design` | 按业务任务组织信息、导航与操作，统一同一功能在不同入口的交互、反馈和布局 |
 | [业务接口联调](skills/dev-business-api-integration/SKILL.md) | `$dev-business-api-integration` | 核对接口契约与搜索完整性，接通查询、分页、保存回读并处理请求状态 |
 | [业务权限与流程](skills/dev-business-permission-workflow/SKILL.md) | `$dev-business-permission-workflow` | 核对菜单、搜索与快捷入口的权限，保持接口数据范围和状态流程一致 |
 | [编辑器状态与操作](skills/dev-editor-state-interaction/SKILL.md) | `$dev-editor-state-interaction` | 表单与流程设计器、可视化配置中的选中、拖拽、历史、预览和保存恢复 |
@@ -20,6 +20,8 @@
 ## 功能覆盖
 
 ### 后台管理界面设计
+
+从业务对象、判断依据、操作范围和完成条件推导界面。下列页面是应用示例，新的功能可组合这些规则；跨入口统一时，重点核对相同动作的含义、状态反馈和项目视觉约定。
 
 - 布局与导航：区分菜单、对象切换、内容页签、快捷筛选与视图切换，按实际可见动作、宽度和来源组织列表及详情。
 - 表单与弹层：已填字段保留标签、单位与关键约束，条件字段和操作区显隐后收回间距，保持错误定位、独立草稿与键盘操作。
