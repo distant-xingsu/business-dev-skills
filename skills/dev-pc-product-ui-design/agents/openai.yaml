@@ -1,7 +1,7 @@
 interface:
   display_name: "后台管理界面设计"
-  short_description: "设计后台列表、表单与弹层，梳理复杂工作区的主任务、入口和信息层级"
-  default_prompt: "使用 $dev-pc-product-ui-design，按记录管理或复杂工作区选择设计方法，沿用项目组件和业务契约并核验受影响任务。"
+  short_description: "梳理后台菜单、页签和详情布局，保留字段说明，核验权限隐藏与宽窄窗口下的空间分配"
+  default_prompt: "使用 $dev-pc-product-ui-design，按当前任务与可见内容组织页面，沿用项目主题和组件，核验受影响的切换与布局。"
   brand_color: "#2563EB"
 
 policy:
