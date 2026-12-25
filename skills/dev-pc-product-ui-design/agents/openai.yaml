@@ -1,6 +1,6 @@
 interface:
   display_name: "后台管理界面设计"
-  short_description: "按用户任务设计后台布局，改善信息层级、连续操作与跨入口体验"
+  short_description: "设计与评审 PC 后台页面的布局、信息层级、视觉样式和操作体验"
   default_prompt: "使用 $dev-pc-product-ui-design，结合实际字段和操作路径，判断当前后台界面的布局、视觉重点和交互方式。"
   brand_color: "#2563EB"
 

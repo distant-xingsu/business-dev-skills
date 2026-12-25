@@ -1,7 +1,7 @@
 interface:
   display_name: "业务权限与流程"
   short_description: "核对后台菜单、按钮、接口和数据范围，梳理审批、撤回与业务状态转换"
-  default_prompt: "使用 $dev-business-permission-workflow，核对后台目标功能的角色、数据范围与状态条件，修复跨入口差异并验证相关允许和拒绝路径。"
+  default_prompt: "使用 $dev-business-permission-workflow，按当前用例核对主体、数据范围、状态前提和服务端校验。"
 
 policy:
   allow_implicit_invocation: true

@@ -1,6 +1,6 @@
 ---
 name: dev-pc-product-ui-design
-description: "设计、评审或实现 PC 业务后台界面。适用于新功能布局、工作流简化、信息层级、视觉与交互优化、跨入口统一。纯接口、鉴权或画布算法问题无需调用。"
+description: "设计、评审或调整 PC 后台页面的布局、信息层级、视觉样式和操作体验。仅涉及接口、权限或编辑器状态时不适用。"
 ---
 
 # 后台管理界面设计
@@ -30,7 +30,7 @@ description: "设计、评审或实现 PC 业务后台界面。适用于新功�
 
 | 问题 | 参考 |
 | --- | --- |
-| 外壳、树表、筛选、分页与滚动 | [布局与页面模式](references/layout-and-components.md) |
+| 外壳、树表、筛选区、分页栏与滚动布局 | [布局与页面模式](references/layout-and-components.md) |
 | 详情、页签、返回与隐藏区域 | [导航与详情](references/navigation-and-detail.md) |
 | 表单、弹层、长内容和拖动 | [内容与操作](references/content-and-interaction.md) |
 | 连续办理、版本对照、批量操作 | [复杂工作区](references/complex-workspaces.md) |

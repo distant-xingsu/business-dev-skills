@@ -1,7 +1,7 @@
 interface:
   display_name: "编辑器状态与操作"
-  short_description: "处理后台设计器的选中拖拽、批量修改、撤销重做、组件接入与保存预览"
-  default_prompt: "使用 $dev-editor-state-interaction，梳理后台设计器的文档、选择与历史状态，修复目标操作并核验相关预览、保存快照或资源生命周期。"
+  short_description: "处理设计器的选中拖拽、批量编辑、撤销重做、预览和保存快照一致性"
+  default_prompt: "使用 $dev-editor-state-interaction，沿当前设计器操作定位文档、历史或预览从哪一步出现偏差。"
 
 policy:
   allow_implicit_invocation: true
